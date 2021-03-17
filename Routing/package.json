@@ -1,7 +1,6 @@
 {
-  
   "scripts": {
-    "start": "node index",
+    "start": "node init && node index",
     "serve": "nodemon server.js"
   }
 }
